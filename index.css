@@ -774,7 +774,7 @@ hr {
     }
     
     .products-grid {
-        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
     }
     
     .footer-section {
@@ -873,4 +873,5 @@ hr {
             .cart-icon {
                 font-size: 1.3rem;
             }
+
         }
